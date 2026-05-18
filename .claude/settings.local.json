@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ffmpeg -version)",
+      "Bash(python3 -m venv venv)",
+      "Bash(./venv/bin/pip install *)",
+      "Bash(./venv/bin/pip list *)",
+      "Bash(./venv/bin/python youtube_to_mp3.py \"https://www.youtube.com/watch?v=jNQXAC9IVRw\")",
+      "Bash(file downloads/*.mp3)",
+      "Bash(./venv/bin/python youtube_to_mp3.py \"https://www.youtube.com/watch?v=QjH5xELZD-Q&list=RDQjH5xELZD-Q&start_radio=1\")",
+      "Bash(yt-dlp --version)",
+      "Bash(pip3 show *)",
+      "Bash(pipx list *)",
+      "Bash(brew list *)"
+    ]
+  }
+}
