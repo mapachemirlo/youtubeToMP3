@@ -12,6 +12,7 @@ from yt_dlp.utils import DownloadError
 def download_as_mp3(
     url: str, output_dir: Path, quality: str = "192", playlist: bool = False
 ) -> Path:
+    url = url.replace("\\", "")
     output_dir.mkdir(parents=True, exist_ok=True)
 
     ydl_opts = {
